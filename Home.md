@@ -1,1 +1,1 @@
-Welcome to the lil_shrugger wiki!
+* [Developer Docs](https://github.com/CuBoulder/lil_shrugger/wiki/Developers)
