@@ -3,7 +3,6 @@ This user guide is intended for people using Lil' Shrugger to add/edit code or s
 The guide is broken down into pages and specific actions.
 
 Pages:
-* Sites
 * [Sites](https://github.com/CuBoulder/lil_shrugger/wiki/Sites)
 * Update Sites
 * Settings
