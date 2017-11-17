@@ -1,0 +1,1 @@
+The Code page contains all the Lil' Shrugger functionality related to the code records stored in Atlas. 
