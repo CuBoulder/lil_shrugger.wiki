@@ -4,7 +4,7 @@ The guide is broken down into pages and specific actions.
 
 Pages:
 * Sites
-* Code
+* [Sites](https://github.com/CuBoulder/lil_shrugger/wiki/Sites)
 * Update Sites
 * Settings
 
