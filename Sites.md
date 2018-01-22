@@ -1,12 +1,8 @@
 The Sites page contains all the Lil' Shrugger functionality related to the site's record in Atlas. We also include the stats and code records associated with each site for easier querying functionality. 
 
-## Navbar Icons
+## Navbar
 
-There are four action icons in the navbar on the Sites page.
-- **Search:** The search icon toggles the visibility of the Stats Search component.
-- **Commands:** The commands icon toggles the visibility of the Commands component.
-- **Refresh:** The refresh icon sends a request to Atlas to update the table with fresh data.
-- **Help:** The help icon will take you to this help page. 
+The Navbar component builds the navbar you see at the top of your screen. [https://github.com/CuBoulder/lil_shrugger/wiki/Navbar](https://github.com/CuBoulder/lil_shrugger/wiki/Navbar)
 
 ## Stats Search
 
