@@ -2,21 +2,26 @@ The Sites page contains all the Lil' Shrugger functionality related to site reco
 
 ## Navbar
 
-The Navbar component builds the navbar you see at the top of your screen. 
+The Navbar component builds the navbar you see at the top of your screen.
+
 [https://github.com/CuBoulder/lil_shrugger/wiki/Navbar](https://github.com/CuBoulder/lil_shrugger/wiki/Navbar)
 
 ## Stats Search
 
 The Stats Search component allows you to filter site records based on queries stored in Atlas.
+
 [https://github.com/CuBoulder/lil_shrugger/wiki/Stats-Search](https://github.com/CuBoulder/lil_shrugger/wiki/Stats-Search) 
 
 ## Commands
 
-The Commands component allows you to perform actions on sites based on the result of your queries and filters. [https://github.com/CuBoulder/lil_shrugger/wiki/Commands](https://github.com/CuBoulder/lil_shrugger/wiki/Commands)
+The Commands component allows you to perform actions on sites based on the result of your queries and filters.
+
+[https://github.com/CuBoulder/lil_shrugger/wiki/Commands](https://github.com/CuBoulder/lil_shrugger/wiki/Commands)
 
 ## Data Table
 
-The Data Table component allows you to filter through site records. 
+The Data Table component allows you to filter through site records.
+
 [https://github.com/CuBoulder/lil_shrugger/wiki/Data-Table](https://github.com/CuBoulder/lil_shrugger/wiki/Data-Table)
 
 
