@@ -10,13 +10,7 @@ There are four action icons in the navbar on the Sites page.
 
 ## Stats Search
 
-The Stats Search component should be visible on page load, but if it is not, you can toggle visibility using the action icon.
-
-You will be able to enter a human-readable name in "Query Name", and an autocomplete field will pop up with the available queries you can use. Once you select a query, the "Query" field will populate with some MongoDB syntax that is sent to Atlas as the actual query. You can change that query syntax and press "Search" to update your results, even if the query isn't saved to Atlas yet. 
-
-Some users will have the permissions to save the query to Atlas. If you have that permission, you'll see more than the two fields mentioned above. With those permissions, you will be able to add other query fields, like description and tags, and save your new query by either creating a whole new query or modifying an existing query. As long as the MongoDB query syntax is the same, the new query name, tags, etc. will be PATCHed to an existing entry. 
-
-Once you press the "Search" button, the search parameters will be appended to the URL for deep linking purposes. A sample URL might look like `http://live-shrugger-8.pantheonsite.io/shrugger/?filter=launched&query=59c570da926f5b1441c6f494`. The `filter=` parameter will automatically insert text into the "Filter Table" field while the `query=` parameter will automatically search stats using the query tied to that query ID. You should be able to share those URLs with anyone and have them see the same results you see when performing your search. 
+The Stats Search component allows you to filter site records based on queries stored in Atlas. [https://github.com/CuBoulder/lil_shrugger/wiki/Stats-Search](https://github.com/CuBoulder/lil_shrugger/wiki/Stats-Search) 
 
 ## Commands
 
