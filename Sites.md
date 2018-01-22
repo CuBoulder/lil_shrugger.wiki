@@ -9,7 +9,6 @@ The Navbar component builds the navbar you see at the top of your screen.
 ## Stats Search
 
 The Stats Search component allows you to filter site records based on queries stored in Atlas.
-
 [https://github.com/CuBoulder/lil_shrugger/wiki/Stats-Search](https://github.com/CuBoulder/lil_shrugger/wiki/Stats-Search) 
 
 ## Commands
