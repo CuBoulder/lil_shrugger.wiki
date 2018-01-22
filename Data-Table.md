@@ -20,3 +20,8 @@ For example, to get a list of available sites would amount to `row.status === 'a
 
 You may encounter the following error messages:
 - **"Cannot read property..."** - Not all rows in the data table have values for what you're searching. Your results are probably still accurate since the rows without values aren't included in the results, but to avoid the error message for an expression like `row.label.includes('Digital')` you can check for the value before the second comparison, e.g. `row.label && row.label.includes('Digital')`.
+
+## Rows
+
+The Data Table passes in each row's data to a child component called "Row". 
+[https://github.com/CuBoulder/lil_shrugger/wiki/Row](https://github.com/CuBoulder/lil_shrugger/wiki/Row)
