@@ -15,6 +15,10 @@ The Stats Search component allows you to filter site records based on queries st
 The Commands component allows you to perform actions on sites based on the result of your queries and filters.
 [https://github.com/CuBoulder/lil_shrugger/wiki/Commands](https://github.com/CuBoulder/lil_shrugger/wiki/Commands)
 
+## Create Code
+
+The Create Site component currently only sends a request to create a site with a status of "pending". In the future, it will be expanded to allow the creation of sites with certain bundles.
+
 ## Data Table
 
 The Data Table component allows you to filter through site records.
