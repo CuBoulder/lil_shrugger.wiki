@@ -38,7 +38,7 @@ Report types include:
 
 ## Data Table
 
-The Data Table component allows you to filter through site records. (https://github.com/CuBoulder/lil_shrugger/wiki/Data-Table)[https://github.com/CuBoulder/lil_shrugger/wiki/Data-Table]
+The Data Table component allows you to filter through site records. [https://github.com/CuBoulder/lil_shrugger/wiki/Data-Table](https://github.com/CuBoulder/lil_shrugger/wiki/Data-Table)
 
 ### Rows
 
