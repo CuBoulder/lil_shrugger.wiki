@@ -58,6 +58,9 @@ While you could use the fuzzy filter to search for all "available" sites and get
 
 For example, to get a list of available sites would amount to `row.status === 'available'`, and to get a list of sites with certain bundles you can do `row.packages.some((val) => { if(val) { return val.match(/(cu_newsletter_bundle|cu_digital_campaign_bundlel)/i); } return false;})` where the bundles are in `val.match` regex. It can be a bit tricky to find the right syntax for your query, but this wiki will include a list of common filter expressions you can use.
 
+You may encounter the following error messages:
+- **"Cannot read property..."** - Not all rows in the data table have values for what you're searching. Your results are probably still accurate since the rows without values aren't included in the results, but to avoid the error message for an expression like `row.label.includes('Digital')` you can check for the value before the second comparison, e.g. `row.label && row.label.includes('Digital')`.
+
 ### Rows
 
 The columns in the data table can be set on the Settings page, but some columns are included by default. Since the list of columns to include is stored on your browser client, don't worry that you will change column options for everyone. Only you will see the different columns update.   
