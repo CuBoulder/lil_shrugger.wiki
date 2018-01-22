@@ -1,4 +1,4 @@
-The Sites page contains all the Lil' Shrugger functionality related to the site's record in Atlas. We also include the stats and code records associated with each site for easier querying functionality. 
+The Sites page contains all the Lil' Shrugger functionality related to site records in Atlas. We also include the stats and code records associated with each site for easier querying functionality. The page consists of the following components.
 
 ## Navbar
 
