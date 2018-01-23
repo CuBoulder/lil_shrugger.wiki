@@ -21,7 +21,7 @@ The Create Site component currently only sends a request to create a site with a
 
 ## Data Table
 
-The Data Table component allows you to filter through site records.
+The Data Table component allows you to filter through site records as well as editing and deleting them.
 [https://github.com/CuBoulder/lil_shrugger/wiki/Data-Table](https://github.com/CuBoulder/lil_shrugger/wiki/Data-Table)
 
 
