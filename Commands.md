@@ -6,4 +6,4 @@ You need special permissions to see the commands select list. All commands are c
 
 Clicking the checkbox in the headers section of the data table will select all rows out of the current filtered results set.
 
-NOTE: Currently, you need to deselect all of the rows if you make a new query or filter by a different string. You can use the [Chrome Vue Dev Tools extension](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en) to inspect the Vuex store in order to see how many sites are currently selected to be sent commands.
+**NOTE:** Currently, you need to deselect all of the rows if you make a new query or filter by a different string. You can use the [Chrome Vue Dev Tools extension](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en) to inspect the Vuex store in order to see how many sites are currently selected to be sent commands.
