@@ -4,7 +4,7 @@ The Reports component exports data from the DataTable in various formats. Functi
 
 ### exportTable: 
 
-This export only includes the visible columns set on the Settings page. The Report Options input currently has no effect on the "exportTable" report. 
+This export only includes the visible columns set on the Settings page. Before you export your report, make sure you save the columns you want to export on the Settings page and that those columns appear in the DataTable on the Sites page. The export will only include rows that are listed in the "Result Count:", and you can filter the result set to only include the rows you need. 
 
 ### exportSiteContactEmail:
 
