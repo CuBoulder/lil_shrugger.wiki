@@ -1,13 +1,5 @@
-The Commands component may not be visible on page load, but you can toggle its visibility via the commands action icon. You will see one or two sections listed in the Commands component depending on the permissions:
+The Commands component sends commands to Atlas that are run on a certain set of sites. This feature may not appear if you have insufficient permissions, but it can be toggled into view if you see the "Commands" icon in the navbar.
 
-## Commands
+## Select A Command
 
-You need special permissions to see the commands select list. All commands are currently entered using a different application, but you can select from the list of available commands and run them on sites selected via the checkbox next to their row. Clicking the checkbox in the headers section of the data table will select all rows out of the current filtered results set. 
-
-## Reports 
-
-The reports functionality will be continually built out on Lil' Shrugger, but for now, you can export the data listed in the table to a CSV file and export an email list. 
-
-Report types include:
-- **exportTable:** This export only includes the visible columns set on the Settings page. The Report Options input currently has no effect on the "exportTable" report. 
-- **exportSiteContactEmail:** This export will generate a list of emails exported as a comma-separated .txt file. The Report Options input needs to be filled in with the user roles you wish to include: `all, site_contact, content_editor, and/or edit_my_content`. You can combine roles with commas, like `site_contact,content_editor`, to get combined role emails, but to get emails from all users you can only specify `all` in the input.  
+You need special permissions to see the commands select list. All commands are currently entered using a different application, but you can select from the list of available commands and run them on sites selected via the checkbox next to their row. Clicking the checkbox in the headers section of the data table will select all rows out of the current filtered results set.  
