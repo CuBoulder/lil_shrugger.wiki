@@ -4,7 +4,7 @@ Most of the documentation pages can be found in the sidebar to the ==>>
 
 [App Structure](https://github.com/CuBoulder/lil_shrugger/wiki/App-Structure)
 
-###Page Components:
+### Page Components:
  - Code
  - Packages
  - Settings
