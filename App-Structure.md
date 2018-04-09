@@ -18,8 +18,8 @@ This directory contains the assets needed to build the application. Other than t
 - **Pages** - Each "page" corresponds to a route in the application. The page Vue instance should contain configuration and methods specific to each route that need to be passed down to child components. Truthfully, a lot of the configuration can go into the store.
 - **Router** - This folder contains the logic needed to make the router work. It simply matches routes to components.
 - **Store** - The store will be split up into several modules relating to each "Page", but it contains all state that needed to be shared across the application.
-- **App.vue** -
-- **main.js** - 
+- **App.vue** - This file is the main top-level Vue component that is injected into the main Vue instance. You will see common components and plugins registered in this file.
+- **main.js** - This file creates the main Vue instance and injects the component `App.vue` into that instance.
 
 ## Root-level Files
 
