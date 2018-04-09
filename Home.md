@@ -5,22 +5,49 @@ Most of the documentation pages can be found in the sidebar to the ==>>
 [App Structure](https://github.com/CuBoulder/lil_shrugger/wiki/App-Structure)
 
 Page Components:
- - Sites
  - Code
  - Packages
  - Settings
+ - Sites
 
 Components:
- - DataTable
+ - Commands
  - ConfirmButton
- - MessageArea
- - Navbar
+ - CreateCode
+ - DataTable
  - Inputs
    - AutocompleteInput
    - TagInput
+ - MessageArea
+ - Navbar
+ - Reports
  - Rows
    - Row
-   - RowEdit
    - RowAdd
    - RowDiff
      - DrillDownDiff
+   - RowEdit
+   - RowView
+ - StatsSearch
+
+JavaScripts:
+ - atlas.js
+ - bus.js
+ - code.js
+ - download.js
+ - github.js
+ - shrugger.js
+ - sites.js
+ - stats.js
+
+Store:
+ - store.js
+ - sites.js
+ - code.js
+
+Router:
+ - index.js
+
+Tooling:
+ - Webpack
+ - Test Suite
