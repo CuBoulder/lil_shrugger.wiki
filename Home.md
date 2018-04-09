@@ -10,7 +10,7 @@ Most of the documentation pages can be found in the sidebar to the ==>>
  - Settings
  - Sites
 
-####Components:
+#### Components:
  - Commands
  - ConfirmButton
  - CreateCode
