@@ -10,7 +10,7 @@ Most of the documentation pages can be found in the sidebar to the ==>>
  - Settings
  - Sites
 
-#### Components:
+### Components:
  - Commands
  - ConfirmButton
  - CreateCode
@@ -30,7 +30,7 @@ Most of the documentation pages can be found in the sidebar to the ==>>
    - RowView
  - StatsSearch
 
-JavaScripts:
+### JavaScripts:
  - atlas.js
  - bus.js
  - code.js
@@ -40,14 +40,14 @@ JavaScripts:
  - sites.js
  - stats.js
 
-Store:
+### Store:
  - store.js
  - sites.js
  - code.js
 
-Router:
+### Router:
  - index.js
 
-Tooling:
+### Tooling:
  - Webpack
  - Test Suite
