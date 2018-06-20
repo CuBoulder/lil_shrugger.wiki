@@ -20,7 +20,8 @@ While you could use the fuzzy filter to search for all "available" sites and get
 
 For example, to get a list of available sites would amount to `row.status === 'available'`. A list all launched sites in an update group would be `row.update_group === 2 && row.status === 'launched'`. To get a list of sites with certain bundles you can do `row.packages.some((val) => { if(val) { return val.match(/(cu_newsletter_bundle|cu_digital_campaign_bundle)/i); } return false;})` where the bundles are in `val.match` regex. 
 
-It can be a bit tricky to find the right syntax for your query, but the application will be updated with each release to add functions that help you query for common needs. For example, filtering by bundles as mentioned above can be simplified to `packages.or('cu_newsletter_bundle|cu_digital_campaign_bundle')` with a query helper object.
+
+It can be a bit tricky to find the right syntax for your query, but the application will be updated with each release to add functions that help you query for common needs. For example, filtering by bundles as mentioned above can be simplified to `packages.or('cu_newsletter_bundle|cu_digital_campaign_bundle')` with a query helper object. **Currently broken :(**
 
 You may encounter the following error messages:
 - **"Cannot read property..."** - Not all rows in the data table have values for what you're searching. Your results are probably still accurate since the rows without values aren't included in the results, but to avoid the error message for an expression like `row.label.includes('Digital')` you can check for the value before the second comparison, e.g. `row.label && row.label.includes('Digital')`.
