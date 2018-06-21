@@ -53,5 +53,6 @@ Most of the documentation pages can be found in the sidebar to the ==>>
  - [Config]()
 
 ### Test Suite
+ - [Manual Testing](https://github.com/CuBoulder/lil_shrugger/wiki/Manual-Testing)
  - [Karma]()
  - [Nightwatch]()
