@@ -10,11 +10,11 @@ This export only includes the visible columns set on the Settings page. Before y
 
 These exports will generate a list of emails or Identikeys as a comma-separated .txt file. All user roles listed in the stats reports are exported by default. The Report Options input can be used to filter the user roles you wish to include: 
 - all
-- site_contact
+- site_owner
 - content_editor
 - edit_my_content 
 
-You can combine roles with commas, like `site_contact,content_editor`, to get specific roles included in the export.
+You can combine roles with commas, like `site_owner,content_editor`, to get specific roles included in the export.
 
 ### exportBundleStats:
 
