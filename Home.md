@@ -28,6 +28,7 @@ Most of the documentation pages can be found in the sidebar to the ==>>
      - [DrillDownDiff]()
    - [RowEdit]()
    - [RowView]()
+   - [RowBackup](https://github.com/CuBoulder/lil_shrugger/wiki/RowBackup)
  - [StatsSearch](https://github.com/CuBoulder/lil_shrugger/wiki/Stats-Search)
 
 ### JavaScripts:
