@@ -11,3 +11,11 @@ Then, you should click the view row icon, the "eyeball thing", to reveal the Bac
 <img width="939" alt="screen shot 2019-02-27 at 2 26 19 pm" src="https://user-images.githubusercontent.com/3640707/53517099-dfc3be00-3a9b-11e9-9417-d796477b5c4e.png">
 
 ## Download The Backups
+
+You'll then see an `scp` command that you can paste into your terminal to start downloading the site files and/or database. Sometimes an Atlas backup record may point to files that aren't on the server anymore. You can log onto the individual server and look at the path given for the backup files to determine if there are any other backup files related to the site. The `sid` field can be used to grep the directory of backups like `ls /nfs/prod_backups/backups/ | grep p123456`.
+
+The backups are listed sequentially in the order that they were made so the most recent backups will be located at the bottom of the list.
+
+## Troubleshooting
+
+If you find any problems or want to suggest improvements, please file an issue in this project's issue queue.
