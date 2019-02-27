@@ -16,6 +16,8 @@ You'll then see an `scp` command that you can paste into your terminal to start 
 
 The backups are listed sequentially in the order that they were made so the most recent backups will be located at the bottom of the list.
 
+The command you copy and paste downloads the files to your `~/Downloads` directory by default. You can change the directory if you want after you paste in the command to your terminal.
+
 ## Troubleshooting
 
 If you find any problems or want to suggest improvements, please file an issue in this project's issue queue.
