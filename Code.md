@@ -7,7 +7,9 @@ The Navbar component builds the navbar you see at the top of your screen.
 
 ## Create Code
 
-The Create Code component allows you to add code to Atlas from any repository listed in the CU Boulder GitHub account.
+The Create Code component allows you to add code to Atlas from any repository listed in the CU Boulder GitHub account. The repositories are listed in alphabetical order but they can be arranged in the chronological order of when they were last updated, as well, via changing "Repositories Listing" on the Settings page.
+
+You will encounter code that is not on the CU GitHub account but is in Atlas. Atlas can interact with code that is hosted anywhere. If you need to modify or add a code asset, then you should use a tool like Postman to send the payload. Sample requests for code items can be found at https://github.com/CuBoulder/atlas#code-items.
 
 ## Data Table
 
