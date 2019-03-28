@@ -1,6 +1,6 @@
-The Settings page lists all of the configurations you change in the Lil' Shrugger application. 
+The Settings page lists all of the configurations you change in the Lil' Shrugger application. Depending on your permissions, you may see a section for entering your credentials for Atlas and GitHub.
 
-Depending on your permissions, you may see a section for entering your credentials for Atlas and GitHub.
+These settings are stored via `localStorage` so that they persist across user sessions. The vuex store refreshes at each reload and some settings, like credentials, need to be preserved somewhere. In the future, these settings would be best stored in the cloud somewhere, but `localStorage` works for now. You can clear your variables with an option at the bottom of the form in addition to saving the form values.
 
 ## Atlas Credentials
 
