@@ -47,13 +47,9 @@ Most of the documentation pages can be found in the sidebar to the ==>>
  - [code.js]()
 
 ### Router:
- - [index.js]()
-
-### Webpack:
- - [Build]()
- - [Config]()
+ - [router.ts]()
 
 ### Test Suite
  - [Manual Testing](https://github.com/CuBoulder/lil_shrugger/wiki/Manual-Testing)
- - [Karma]()
- - [Nightwatch]()
+ - [Jest]()
+ - [Cypress()
