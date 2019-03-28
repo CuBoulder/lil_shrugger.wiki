@@ -52,4 +52,4 @@ Most of the documentation pages can be found in the sidebar to the ==>>
 ### Test Suite
  - [Manual Testing](https://github.com/CuBoulder/lil_shrugger/wiki/Manual-Testing)
  - [Jest]()
- - [Cypress()
+ - [Cypress]()
